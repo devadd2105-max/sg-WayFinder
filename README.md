@@ -1,5 +1,7 @@
 # SG Wayfinder
 
+**Live:** [devadd2105-max.github.io/sg-WayFinder/](https://devadd2105-max.github.io/sg-WayFinder/)
+
 A Singapore navigation game. You are dropped into Street View somewhere in Singapore with no address and no labels. Then:
 
 1. **Locate** – work out where you are and drop a pin on the map.
